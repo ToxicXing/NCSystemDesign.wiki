@@ -6,17 +6,18 @@ Welcome to the NCSystemDesign wiki!
 2. Consistent Hashing
 
 3. Features in User System 
-   User sign in/ sign up
+   
+   * User sign in/ sign up
 
-   User data persistence and query
+   * User data persistence and query
 
-   Friend relationship persistence and query
+   * Friend relationship persistence and query
 
 # Real-time Service(message system)
 1. Features in message system
-   Sending and receiving messages
-   Message persistence and query
-   Type indicator
+   * Sending and receiving messages
+   * Message persistence and query
+   * Type indicator
 
 # Online Status(red/green light, user online or not)
-  User online status
+  * User online status
