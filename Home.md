@@ -5,8 +5,7 @@ Welcome to the NCSystemDesign wiki!
    Calculate QPS and peak QPS: peak QPS = QPS * (any number between 2 - 10).
 2. Consistent Hashing
 
-3. Features in User System
-
+3. Features in User System 
    User sign in/ sign up
 
    User data persistence and query
