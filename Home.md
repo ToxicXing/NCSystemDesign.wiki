@@ -3,6 +3,8 @@ Welcome to the NCSystemDesign wiki!
    Estimate amount of users and frequency of activities.
    Calculate QPS and peak QPS: peak QPS = QPS * (any number between 2 - 10).
    Choose correct storage db according to QPS.
+   User system is "read heavy" system. Read queries are much much more than write quires. For a read heavy system, we use cache to optimize it.
+
 1. SQL vs NoSQL
    * MySQL and PosgreSQL: support roughly 1K QPS
    * MongoDB and Cassandra (those db stores data on "DISK" and read data from disk when you query something): support roughly 10K QPS
