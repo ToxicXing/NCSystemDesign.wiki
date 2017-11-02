@@ -1,9 +1,9 @@
 Welcome to the NCSystemDesign wiki!
 # User System
-   Estimate amount of users and frequency of activities.
-   Calculate QPS and peak QPS: peak QPS = QPS * (any number between 2 - 10).
-   Choose correct storage db according to QPS.
-   User system is "read heavy" system. Read queries are much much more than write quires. For a read heavy system, we use cache to optimize it.
+   1. Estimate amount of users and frequency of activities.
+   2. Calculate QPS and peak QPS: peak QPS = QPS * (any number between 2 - 10).
+   3. Choose correct storage db according to QPS.
+   4. User system is "read heavy" system. Read queries are much much more than write quires. For a read heavy system, we use cache to optimize it.
 
 1. SQL vs NoSQL
    * MySQL and PosgreSQL: support roughly 1K QPS
