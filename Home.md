@@ -13,11 +13,14 @@ Welcome to the NCSystemDesign wiki!
 2. Consistent Hashing
 
 3. Features in User System 
-   
    * User sign in/ sign up
    * User data persistence and query
    * Friend relationship persistence and query
-
+4. Common cache software
+   * Memcached: doesn't support data persistence
+   * Redis: support data persistence
+    public class Java {
+    }
 # Real-time Service(message system)
 1. Features in message system
    * Sending and receiving messages
