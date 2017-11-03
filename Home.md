@@ -23,7 +23,7 @@ Welcome to the NCSystemDesign wiki!
      1. Redis can do data persistence but memcached can't. It's actually not a big deal because we don't expect cache do data persistence. 
      2. Memory grows a little more than the size it is used every time when you insert a k-v pair to memcached. Memcached doesn't reclaim memory usage after you flush it. So if you have 256MB data in memcached and the capacity of memcache is still 256MB even though you flush everything. Redis is able to reclaim memory usage. 
      3. Redis can dump data to disk and memcached can't. 
-     4. Redis inlcudes cluster support so that you can have multiple Redius nodes works as a shared storage. 
+     4. Redis inlcudes cluster support so that you can have multiple Redius nodes working as a shared storage. It is able to continue operations when some of the nodes are experiencing failures or are unable to communicate with the rest of the cluster. 
      5. In datatype, Memcached is limited to strings and Redis supports multiple data type (string, hash, list, set and sorted set...).
 
 # Real-time Service(message system)
