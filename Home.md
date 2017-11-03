@@ -19,6 +19,12 @@ Welcome to the NCSystemDesign wiki!
 4. Common cache software
    * Memcached: doesn't support data persistence
    * Redis: support data persistence
+   * Memcached vs Redis: both are really fast, in-memory data storage. both are good but redis is better. 
+     1. Redis can do data persistence but memcached can't. It's actually not a big deal because we don't expect cache do data persistence. 
+     2. Memory grows a little more than the size it is used every time when you insert a k-v pair to memcached. Memcached doesn't reclaim memory usage after you flush it. So if you have 256MB data in memcached and the capacity of memcache is still 256MB even though you flush everything. Redis is able to reclaim memory usage. 
+     3. Redis can dump data to disk and memcached can't. 
+     4. Redis inlcudes cluster support so that you can have multiple Redius nodes works as a shared storage. 
+     5. In datatype, Memcached is limited to strings and Redis supports multiple data type (string, hash, list, set and sorted set...).
 
 # Real-time Service(message system)
 1. Features in message system
